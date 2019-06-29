@@ -32,4 +32,4 @@ in `BODY`.
 
 ## App icon for mobile device
 
-The folder `rails/public/` has some Powerpoint sources. Design what you like and place the result in folder `rails/public/<filename>.png`. Make sure the name and resolution is as stated in the manifest.
+The folder `rails/public/favicon` has some Powerpoint sources. Design what you like and place the result in folder `rails/public/<filename>.png`. Make sure the name and resolution is as stated in the manifest.
