@@ -12,11 +12,11 @@ in `HEADER`.
 
 ## Offline support
 
-Created file `offline.html` to be placed in root directory. This file is in folder `rails/public' for Ruby-on-Rails to find it.
+Created file `offline.html` to be placed in root directory. This file is in folder `rails/public` for Ruby-on-Rails to find it.
 
 ## Service Worker
 
-Create a service worker script `sw.js` to be placed in root directory. This file is in folder `rails/public' for Ruby-on-Rails to find it.
+Create a service worker script `sw.js` to be placed in root directory. This file is in folder `rails/public` for Ruby-on-Rails to find it.
 
 The manifest needs to be run in the generated index.html. This is done in: `rails/app/views/layouts/application.html.erg`. Added there are the lines:
 ```
