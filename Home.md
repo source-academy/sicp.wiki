@@ -3,6 +3,7 @@ Welcome to the cadet-frontend wiki! This is the homepage!
 # Projects
 The list of projects are shown below.
 
+## [[Contributing Exercise Solutions|Contributing Exercise Solutions]]
 ## [[PDF Edition|PDF Edition]]
 ## [[Web Edition|Web Edition]]
 ## [[Progressive Web App|Progressive Web App]]
