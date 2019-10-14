@@ -1,10 +1,10 @@
 You can contribute in two ways: (1) using an Issue in this repository, and (2) using Git and XML via Pull Request.
 
-## Regarding (1): Uing an Issue in this repository
+## 1. Using an Issue in this repository
 
 Go to [Issues](https://github.com/source-academy/sicp/issues) and click on "New Issue". Then just enter your solution. We will take a look and include it in the textbook if it's correct. It's very useful to add test cases, which we can then include as examples in the textbook.
 
-## Regarding (2): Using Git and XML, via Pull Request
+## 2. Using Git and XML, via Pull Request
 
 If you want to contribute to exercise solutions via Git and XML, using a Pull Request, you need to know the basics of Git, and the structure of `SNIPPET` tags. Here are the components:
 * `NAME`: optional; at most one; allows other `SNIPPET`s to refer to and "require" this program. Example: `<NAME>my_program</NAME>`
