@@ -1,4 +1,4 @@
-You can contribute in two ways: (1) using an Issue in this repository, and (2) using Git and XML via Pull Request.
+You can contribute in the following two ways.
 
 ## 1. Using an Issue in this repository
 
