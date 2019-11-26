@@ -1,0 +1,1 @@
+Here goes a description of the SNIPPET tag.
