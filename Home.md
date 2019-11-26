@@ -8,8 +8,9 @@ The list of projects are shown below.
 ## [[Web Edition|Web Edition]]
 ## [[Progressive Web App|Progressive Web App]]
 ## [[EPUB Edition|EPUB Edition]]
-## XML
-### [[Index|Index]]
+## Documenting our XML
+The XML in SICP needs to be documented better. For now, the following serves as a quick reference.
+** [[INDEX|INDEX]]
 ### [[SNIPPET|SNIPPET]]
 
 
