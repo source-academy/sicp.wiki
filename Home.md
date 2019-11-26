@@ -8,7 +8,9 @@ The list of projects are shown below.
 ## [[Web Edition|Web Edition]]
 ## [[Progressive Web App|Progressive Web App]]
 ## [[EPUB Edition|EPUB Edition]]
-## [[Index|Index]]
+## XML
+### [[Index|Index]]
+### [[SNIPPET|SNIPPET]]
 
 
 # Policy on Issues and PRs
