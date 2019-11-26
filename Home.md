@@ -10,8 +10,8 @@ The list of projects are shown below.
 ## [[EPUB Edition|EPUB Edition]]
 ## Documenting our XML
 The XML in SICP needs to be documented better. For now, the following serves as a quick reference.
-** [[INDEX|INDEX]]
-### [[SNIPPET|SNIPPET]]
+* [[INDEX|INDEX]]
+* [[SNIPPET|SNIPPET]]
 
 
 # Policy on Issues and PRs
