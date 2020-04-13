@@ -6,6 +6,7 @@ The list of projects are shown below.
 ## [[Contributing Exercise Solutions|Contributing Exercise Solutions]]
 ## [[PDF Edition|PDF Edition]]
 ## [[Web Edition|Web Edition]]
+## [[Split Edition|Split Edition]]
 ## [[Progressive Web App|Progressive Web App]]
 ## [[EPUB Edition|EPUB Edition]]
 ## Documenting our XML
