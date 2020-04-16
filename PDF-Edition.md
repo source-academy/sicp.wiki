@@ -8,7 +8,7 @@ For development & deployment:
 Run `npm install` to install dependencies.
 
 ## Generating Latex Files
-Run `npm start`.
+Run `npm start pdf`.
 This will also warn of some potential errors in the xml.
 
 Latex files will be in the latex folder.
