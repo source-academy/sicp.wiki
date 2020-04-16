@@ -5,16 +5,20 @@ The list of our projects is shown below.
 
 ## [[Contributing Exercise Solutions|Contributing Exercise Solutions]]
 ## [[PDF Edition|PDF Edition]]
+A PDF edition developed in a `nodejs` system using `latex`.
 ## [[EPUB Edition|EPUB Edition]]
+An EPUB edition developed in a `nodejs` system using `latex` and `pandoc`.
 ## [[Web Edition|Web Edition]]
+A web edition developed in a `nodejs` system.
 ## [[Split Edition|Split Edition]]
+A Split web edition that display the original and Javascript adaption of the SICP textbook side-by-side.
 ## [[Progressive Web App|Progressive Web App]]
 ## Documenting our XML
 The XML in SICP needs to be documented better. For now, the following serves as a quick reference.
 * [[INDEX|INDEX]]
 * [[SNIPPET|SNIPPET]]
-* [[SECTION|SECTION]] (similar: SUBSECTION, SUBSUBSECTION SUBSUBSUBSECTION)
-
+* [[SECTION|SECTION]] (similar: CHAPTER, SUBSECTION, SUBSUBSECTION)
+* [[SPLIT & SPLITINLINE|SPLIT & SPLITINLINE]]
 
 # Policy on Issues and PRs
 
