@@ -1,6 +1,6 @@
 # SICP.JS Textbook
 Welcome to the SICP.JS Textbook wiki! 
-# Projects
+
 The list of our projects is shown below.
 
 ## [[PDF Edition|PDF Edition]]
@@ -12,6 +12,9 @@ A web edition developed in a `nodejs` system.
 ## [[Split Edition|Split Edition]]
 A split web edition that displays the original and Javascript adaption of the SICP textbook side-by-side.
 ## [[Progressive Web App|Progressive Web App]]
+
+# Textbook Content
+
 ## [[Contributing Exercise Solutions|Contributing Exercise Solutions]]
 ## Documenting our XML
 The XML in SICP needs to be documented better. For now, the following serves as a quick reference.
