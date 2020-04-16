@@ -1,14 +1,14 @@
 # SICP.JS Textbook
-Welcome to the SICP.JS Textbook wiki! This is the homepage!
+Welcome to the SICP.JS Textbook wiki! 
 # Projects
-The list of projects are shown below.
+The list of our projects is shown below.
 
 ## [[Contributing Exercise Solutions|Contributing Exercise Solutions]]
 ## [[PDF Edition|PDF Edition]]
+## [[EPUB Edition|EPUB Edition]]
 ## [[Web Edition|Web Edition]]
 ## [[Split Edition|Split Edition]]
 ## [[Progressive Web App|Progressive Web App]]
-## [[EPUB Edition|EPUB Edition]]
 ## Documenting our XML
 The XML in SICP needs to be documented better. For now, the following serves as a quick reference.
 * [[INDEX|INDEX]]
