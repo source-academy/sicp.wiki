@@ -1,3 +1,5 @@
+# SICP.JS Textbook
+
 Welcome to the SICP.JS Textbook wiki! 
 
 The list of our projects is shown below.
