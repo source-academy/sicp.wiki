@@ -13,6 +13,7 @@ The list of projects are shown below.
 The XML in SICP needs to be documented better. For now, the following serves as a quick reference.
 * [[INDEX|INDEX]]
 * [[SNIPPET|SNIPPET]]
+* [[SECTION|SECTION]] (similar: SUBSECTION, SUBSUBSECTION SUBSUBSUBSECTION)
 
 
 # Policy on Issues and PRs
