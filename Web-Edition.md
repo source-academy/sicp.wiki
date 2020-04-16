@@ -1,10 +1,7 @@
-# Mobile-friendly Web Edition
-For development & deployment:
+## Requirements
 
-* Rails 5.0.2
-* Wget 1.19
-* Java (for YUI Compressor)
-* GNU Make 4.2
+For development & deployment:
+* node.js
 
 The generated web pages are static and can be hosted on any standard web servers.
 
@@ -12,39 +9,32 @@ The generated web pages are static and can be hosted on any standard web servers
 
 The original text is stored as xml files in the `xml` folder.
 
-The html pages are generated in two steps. In the first step, the xml pages are imported to a Rails application. The application has three models: `Chapter`, `Snippet` and `Reference`. Content from each xml file is stored in a corresponding `chapter` record, while each named snippet is stored as a `snippet`, and each named section, subsection, figure or exercise is stored as a `reference`. When a snippet is evaluated, all its requirements are executed at background and its examples would be executed to evaluate the functionality and correctness while the snippet itself is displayed in the `Source Academy` platform. When a page is loaded, the xml contents are formatted into html pages by `Nokogiri`.
+The html pages are generated in three steps. 
+1. Generate Table of Content, containing information on `chapterIndex` and `chapterTitle` of different chapters/sections/subsections.
 
-After the rails server is up and running, a copy of the html pages are saved locally using `Wget`.
+2. Process all `xml` files  and set up `Snippet`s and `Reference`s
 
-## Configuration
+   `setupSnippetsHtml` function in [processSnippetHtml.js](nodejs/processingFunctions/) file process all the `<SNIPPET>` tags found in the xml files and store their respective `name`, `codeStr` and `requireName` in an object `snippetStore` for later reference.
 
-Set the server for the playground in: rails/app/controllers/chapters_controller.rb: var url
+   `setupReferencesHtml` function in [processReferenceHtml.js](nodejs/processingFunctions/) file found all `<LABEL>` tags in the xml files. Depend on their parent being `<SECTION>`, `<FIGURE>`, `<EXERCISE>` or `<FOOTNOTE>`, their respective `referenceName`, `displayName`, `href` and `chapterIndex` of the chapter they belong to are stored in an object `referenceStore` for later reference.
 
-Before deploying, change the configurations at [constants.rb.def](rails/config/initializers/constants.rb.def).
+3. Translate `xml` content to `html` and write into the generated `html` files inside [sicp_html/chapter/](sicpjs_html/chapter/) folder
 
-`IDE_PREFIX`: The snippet and its requirements are sent through a GET request to the IDE. Change it to the correct URL and GET parameter name. Required snippets are sent by the name 'hidden'. To change this value, see the show method in [chapters_controller.rb](rails/app/controllers/chapters_controller.rb).
+   see `parseXmlHtml.js` file for further details on the translation process of each `xml` tags.
 
-`GCSE_CX`: The search engine ID of Google Custom Search. Create a new one [here](https://cse.google.com/cse/create/new).
+
+## Set up
+Run `npm install` to install dependencies.
 
 ## Deployment
-Run `make web`. The generated html pages and assets are saved in `rails-html` folder.
+Run `make web`. 
 
-Run `make clean` to remove all generated pages, logs and temporary files.
-
-If the server is still running, try:
-
-$ lsof -wni tcp:3000
-Then, use the number in the PID column to kill the process:
-
-$ kill -9 PID
+The generated html pages and assets are saved in `sicpjs_html` folder.
 
 ## Development
-The Rails project is located at [rails](rails/). To test any changes made to the rails project itself, use the built-in server by running `rails s`. Specifically, the xml to html step is done by the `Chapters` controller, although in hindsight I realized it should be handled by model instead. Now it is at both the controller and model, but except for the index page, all other xml to html conversions are still handled by the controller. It would be a good idea to clean this part up before changing anything in those two files to ensure consistency.
 
-If any changes are made to the xml file but you only want to test the dynamic/rails version of website, run `rails runner app/helpers/import_textbook.rb` to import the modified textbook to database.
+The entire program is located at [nodejs](nodejs/). To test any changes made to the nodejs project, `cd sicpjs_html && http-server` to view the textbook on a local server.
 
-Static site generation is handled by `rails/Rakefile`. It outputs the html pages to `rails/out` by default. Run `rake static:generate` to test this step.
+For future developers, start with [index.js](nodejs/index.js) and [parseXmlHtml.js](nodejs/parseXmlHtml.js). Most of the remaining functions (helper functions) can be found being references from these two files.
 
 ## Bugs
-* Google Custom Search doesn't seem to be working.
-* The snippets containing '\n' would lead to newline rather than showing charater '\n' in the `Source Academy` platform. This problem is difficult to eliminate because the code encoder cannot differentiate them when reading content.
