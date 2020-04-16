@@ -16,6 +16,7 @@ A split web edition that displays the original and Javascript adaption of the SI
 # Textbook Content
 
 ## [[Contributing Exercise Solutions|Contributing Exercise Solutions]]
+You can contribute to the exercise solutions through "Issues" or "Pull Request"
 ## Documenting our XML
 The XML in SICP needs to be documented better. For now, the following serves as a quick reference.
 * [[INDEX|INDEX]]
