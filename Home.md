@@ -21,7 +21,7 @@ The XML in SICP needs to be documented better. For now, the following serves as 
 * [[INDEX|INDEX]]
 * [[SNIPPET|SNIPPET]]
 * [[SECTION|SECTION]] (similar: CHAPTER, SUBSECTION, SUBSUBSECTION)
-* [[SPLIT & SPLITINLINE|SPLIT-&-SPLITINLINE]]
+* [[SPLIT & SPLITINLINE|SPLIT&SPLITINLINE]]
 
 # Policy on Issues and PRs
 
