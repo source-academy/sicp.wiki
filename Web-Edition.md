@@ -27,7 +27,7 @@ The html pages are generated in three steps.
 Run `npm install` to install dependencies.
 
 ## Deployment
-Run `make web`. 
+Run `make web`/ `npm start web`
 
 The generated html pages and assets are saved in `sicpjs_html` folder.
 
