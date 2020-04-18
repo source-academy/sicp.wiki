@@ -12,6 +12,8 @@ An EPUB edition developed in a `nodejs` system using `latex` and `pandoc`.
 A web edition developed in a `nodejs` system.
 ## [[Split Edition|Split Edition]]
 A split web edition that displays the original and Javascript adaption of the SICP textbook side-by-side.
+## [[Source Program from the Textbook|Source Program from the Textbook]]
+Generate all the `Source` code from the textbook, in a form suitable for running.
 ## [[Progressive Web App|Progressive Web App]]
 
 # Textbook Content
