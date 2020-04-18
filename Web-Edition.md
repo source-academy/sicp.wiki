@@ -18,7 +18,7 @@ The html pages are generated in three steps.
 
    `setupReferencesHtml` function in [processReferenceHtml.js](nodejs/processingFunctions/) file found all `<LABEL>` tags in the xml files. Depend on their parent being `<SECTION>`, `<FIGURE>`, `<EXERCISE>` or `<FOOTNOTE>`, their respective `referenceName`, `displayName`, `href` and `chapterIndex` of the chapter they belong to are stored in an object `referenceStore` for later reference.
 
-3. Translate `xml` content to `html` and write into the generated `html` files inside [sicp_html/chapter/](sicpjs_html/chapter/) folder
+3. Translate `xml` content to `html` and write into the generated `html` files inside `html_js` folder
 
    see `parseXmlHtml.js` file for further details on the translation process of each `xml` tags.
 
@@ -33,7 +33,7 @@ The generated html pages and assets are saved in `sicpjs_html` folder.
 
 ## Development
 
-The entire program is located at [nodejs](nodejs/). To test any changes made to the nodejs project, `cd sicpjs_html && http-server` to view the textbook on a local server.
+The entire program is located at [nodejs](nodejs/). To test any changes made to the nodejs project, `cd html_js && http-server` to view the textbook on a local server.
 
 For future developers, start with [index.js](nodejs/index.js) and [parseXmlHtml.js](nodejs/parseXmlHtml.js). Most of the remaining functions (helper functions) can be found being references from these two files.
 
