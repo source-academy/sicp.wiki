@@ -16,11 +16,11 @@ Run `npm install` to install dependencies.
 
 Run `make split`/ `npm start web split`
 
-The generated html pages and assets are saved in `sicp_split_html` folder.
+The generated html pages and assets are saved in `html_split` folder.
 
 ## Development
 
-The entire program is located at [nodejs](nodejs/). To test any changes made to the nodejs project, `cd sicp_split_html && http-server` to view the textbook on a local server.
+The entire program is located at [nodejs](nodejs/). To test any changes made to the nodejs project, `cd html_split && http-server` to view the textbook on a local server.
 
 For future developers, start with [index.js](nodejs/index.js) and [parseXmlHtml.js](nodejs/parseXmlHtml.js). Most of the remaining functions (helper functions) can be found being references from these two files.
 
