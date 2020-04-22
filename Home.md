@@ -4,9 +4,7 @@ To get started, call ```yarn``` and then ```yarn install``` in the `sicp` folder
 
 ## [[PDF Edition|PDF Edition]]
 A PDF edition developed in a `nodejs` system using `latex`: 
-```
-yarn pdf
-```
+```yarn pdf```
 ## [[EPUB Edition|EPUB Edition]]
 An EPUB edition developed in a `nodejs` system using `latex` and `pandoc`.
 ## [[Web Edition|Web Edition]]
