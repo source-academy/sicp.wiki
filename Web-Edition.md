@@ -24,16 +24,16 @@ The html pages are generated in three steps.
 
 
 ## Set up
-Run `npm install` to install dependencies.
+Run `yarn install` to install dependencies.
 
 ## Deployment
-Run `make web`/ `npm start web`
+`yarn web`
 
-The generated html pages and assets are saved in `sicpjs_html` folder.
+The generated html pages are saved in `sicpjs_html` folder.
 
 ## Development
 
-The entire program is located at [nodejs](nodejs/). To test any changes made to the nodejs project, `cd html_js && http-server` to view the textbook on a local server.
+The entire program is located at [nodejs](nodejs/). To test any changes made to the nodejs project, `cd html_js && http-server --port=8080` to view the textbook on a local server, by visiting `localhost:8080` with your browser.
 
 For future developers, start with [index.js](nodejs/index.js) and [parseXmlHtml.js](nodejs/parseXmlHtml.js). Most of the remaining functions (helper functions) can be found being references from these two files.
 
