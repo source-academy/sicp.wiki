@@ -8,10 +8,16 @@ A PDF edition developed in a `nodejs` system using `latex`:
 ```yarn pdf```
 ## [[EPUB Edition|EPUB Edition]]
 An EPUB edition developed in a `nodejs` system using `latex` and `pandoc`.
+
+```yarn epub```
 ## [[Web Edition|Web Edition]]
 A web edition developed in a `nodejs` system.
-## [[Split Edition|Split Edition]]
+
+```yarn web```
+## [[Comparison Edition|Split Edition]]
 A split web edition that displays the original and Javascript adaption of the SICP textbook side-by-side.
+
+```yarn split```
 ## [[Source Program from the Textbook|Source Program from the Textbook]]
 Generate all the `Source` code from the textbook, in a form suitable for running.
 ## [[Progressive Web App|Progressive Web App]]
