@@ -20,6 +20,8 @@ A split web edition that displays the original and Javascript adaption of the SI
 ```yarn split```
 ## [[Source Program from the Textbook|Source Program from the Textbook]]
 Generate all the `Source` code from the textbook, in a form suitable for running.
+
+```yarn js```
 ## [[Progressive Web App|Progressive Web App]]
 
 # Textbook Content
