@@ -1,4 +1,4 @@
-# Progressive Web App
+# Progressive Web App (needs port from Rails to Node)
 
 The mobile-friendly web edition comes with support for progressive web apps: The first time you visit the textbook site with a mobile device, the embedded JS in index.html tries to install a "web app" on the device. Here is how this is done, adapting the instructions here: https://blog.heroku.com/how-to-make-progressive-web-app
 
