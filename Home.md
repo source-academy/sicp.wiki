@@ -1,6 +1,6 @@
 # SICP JS Textbook Wiki
 
-The list of our projects is shown below.
+To get started, use ```yarn``` and then ```yarn install```.
 
 ## [[PDF Edition|PDF Edition]]
 A PDF edition developed in a `nodejs` system using `latex`.
