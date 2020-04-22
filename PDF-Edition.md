@@ -1,20 +1,11 @@
-# XML2Latex
-
 ## Requirements
 For development & deployment:
-* node.js
-
-## Set up
-Run `npm install` to install dependencies.
+* `latexmk`: Version 4.52c
+* `pdflatex`: known working versions
+** pdfTeX 3.14159265-2.6-1.40.18 (TeX Live 2017)
 
 ## Generating Latex Files
-Run `npm start pdf`.
-This will also warn of some potential errors in the xml.
+Run `yarn pdf`.
 
-Latex files will be in the latex folder.
-Compile sicpjs.tex with XeLaTex+MakeIndex+BibTex for the pdf version. 
+Latex and PDF files will be in the `latex_pdf` folder.
 
-## Generating PDF using `latexmk`
-If you have `latexmk` installed, you can automate the generation of the PDF by running:
-```make pdf```
-The generated PDF file will be in `latex/sicpjs.pdf`.
