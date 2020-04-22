@@ -1,5 +1,3 @@
-# Epub
-
 ## Requirements
 For development & deployment:
 * pandoc 2.7.3
