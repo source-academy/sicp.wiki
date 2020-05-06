@@ -29,10 +29,10 @@ Generate all the `Source` code from the textbook, in a form suitable for running
 * `yarn all`: combines `yarn pdf/epub/web/split/js`
 * `yarn lint`: runs linter `prettier` on JavaScript files extracted from the textbook
 * `yarn clean`: removes all generated files
-* `yarn golive`: installs textbook from `docs_out` to its home server at `https://sicp.comp.nus.edu.sg`
+* `yarn golive`: installs textbook from `docs_out` to its home server at [`https://sicp.comp.nus.edu.sg`](https://sicp.comp.nus.edu.sg)
 * `yarn prepare`: copies all generated files to `docs_out`
 * `yarn svgpdf`: converts all SVG files to PDF, for use by LaTeX
-* `yarn staging`: installs textbook from `docs_out` to its staging folder at `https://sicp.comp.nus.edu.sg/staging`
+* `yarn staging`: installs textbook from `docs_out` to its staging folder at [`https://sicp.comp.nus.edu.sg/staging`](https://sicp.comp.nus.edu.sg/staging)
 * `yarn test`: runs all generated JavaScript files using [`js-slang`](https://github.com/source-academy/js-slang) and checks if the result matches the expected result
 * `yarn try`: start local webserver, with `docs_out` as root; visit `localhost:8080` with your browser to see if it all works (run `yarn all` and `yarn prepare` first)
 
