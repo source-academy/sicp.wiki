@@ -47,6 +47,7 @@ The XML in SICP needs to be documented better. For now, the following serves as 
 * [[SECTION|SECTION]] (similar: CHAPTER, SUBSECTION, SUBSUBSECTION)
 * [[SPLIT & SPLITINLINE|SPLIT]]
 * COMMENT: can be added anywhere in the text; will displayed only in the comparison edition, and are rendered in grey 
+* WEB_ONLY: can be added anywhere in the text; will only go in the web editions (JS and split)
 
 # Policy on Issues and PRs
 
