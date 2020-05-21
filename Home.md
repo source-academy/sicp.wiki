@@ -46,7 +46,7 @@ The XML in SICP needs to be documented better. For now, the following serves as 
 * [[SNIPPET|SNIPPET]]
 * [[SECTION|SECTION]] (similar: CHAPTER, SUBSECTION, SUBSUBSECTION)
 * [[SPLIT & SPLITINLINE|SPLIT]]
-* [[COMMENT|COMMENT]] (for comparison edition)
+* COMMENT: can be added anywhere in the text; will displayed only in the comparison edition, and are rendered in grey 
 
 # Policy on Issues and PRs
 
