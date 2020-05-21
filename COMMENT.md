@@ -1,0 +1,1 @@
+COMMENT tags can be added anywhere in the text. They will displayed only in the comparison edition, and are rendered in grey.
