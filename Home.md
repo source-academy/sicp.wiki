@@ -35,6 +35,7 @@ Generate all the `Source` code from the textbook, in a form suitable for running
 * `yarn staging`: installs textbook from `docs_out` to its staging folder at [`https://sicp.comp.nus.edu.sg/staging`](https://sicp.comp.nus.edu.sg/staging)
 * `yarn test`: runs all generated JavaScript files using [`js-slang`](https://github.com/source-academy/js-slang) and checks if the result matches the expected result
 * `yarn try`: start local webserver, with `docs_out` as root; visit `localhost:8080` with your browser to see if it all works (run `yarn all` and `yarn prepare` first)
+* `yarn checktags <argument>`: 0 or 1 arguments can be provided. If 0 arguments are provided, checks all XML files for tags which are not valid and print their locations to the console, where valid tags refer to those listed in the file: `./javascript/findBadTags.js`. If 1 argument is provided, looks for all instances of the provided argument as a tag name and print their locations to the console.
 
 # Textbook Content
 
