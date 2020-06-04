@@ -11,4 +11,4 @@ Tags within SNIPPET include:
 * JAVASCRIPT: the JavaScript source for display; for running, REQUIRE snippets are recursively added
 * JAVASCRIPT_RUN: the JavaScript source for running by clicking on textbook entries. Overrides JAVASCRIPT if present. REQUIRE snippets are recursively added.
 * JAVASCRIPT_TEST: the JavaSCript source for testing programs with `yarn test`. Overrides JAVASCRIPT and JAVASCRIPT_RUN if present. REQUIRE snippets are recursively added.
-* JAVASCRIPT_OUTPUT: the content is added in italics after the program, similar to the original SICP.
+* JAVASCRIPT_OUTPUT: the content is added to the PDF version in italics after the program, similar to the original SICP.
