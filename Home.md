@@ -47,8 +47,9 @@ The XML in SICP needs to be documented better. For now, the following serves as 
 * [[SNIPPET|SNIPPET]]
 * [[SECTION|SECTION]] (similar: CHAPTER, SUBSECTION, SUBSUBSECTION)
 * [[SPLIT & SPLITINLINE|SPLIT]]
-* COMMENT: can be added anywhere in the text; will displayed only in the comparison edition, and are rendered there in grey.
-* WEB_ONLY: can be added anywhere in the text; will only go in the web editions (JS and split). To get the right color-coding in the comparison edition, WEB_ONLY needs to be __inside of__ SPLIT tags.
+* COMMENT: can be added anywhere in the text; will displayed only in the comparison edition, and are rendered there in grey. COMMENT makes a "span" element in HTML, meant for inline comments.
+* WEB_ONLY: can be added anywhere in the text; will only go in the web editions (JS and split). To get the right color-coding in the comparison edition, WEB_ONLY needs to be __inside of__ SPLIT tags. WEB_ONLY makes a "div" element in HTML, meant for paragraphs.
+* PDF_ONLY: can be added anywhere in the text; will only go in the PDF edition.
 
 # Policy on Issues and PRs
 
