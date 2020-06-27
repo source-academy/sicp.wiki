@@ -1,6 +1,8 @@
 # Adapter guidelines
 
-* Never delete any parts from the original; use SPLIT and SPLITINLINE to mark sections where we deviate from the original.
+* Never delete any parts from the original; use SPLIT and SPLITINLINE to mark sections where we deviate from the original. Use XML comments `<!--` and `-->` to comment out original LaTeX index commands, if you don't want to deal with `INDEX` tags for now.
+* Indicate things that need fixing using an XML comment that contains the word ``FIXME``: ``<!-- FIXME: whatever needs to be fixed later -->``
+* Try to format the XML to fit within 80 character line width.
 * Program SNIPPETs should not be wider than 67 characters.
 * Program SNIPPETs should not contain tab characters.
 * Due to a quirk in the XML processor, exercises must have a LABEL tag as the first child element in XML.
