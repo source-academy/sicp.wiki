@@ -1,4 +1,4 @@
-# SICP JS Textbook Wiki
+# Yarn tools
 
 To get started, call ```yarn``` and then ```yarn install``` in the `sicp` folder.
 
