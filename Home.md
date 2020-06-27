@@ -1,3 +1,10 @@
+# Adapter guidelines
+
+* Never delete any parts from the original; use SPLIT and SPLITINLINE to mark sections where we deviate from the original.
+* Program SNIPPETs should not be wider than 67 characters.
+* Program SNIPPETs should not contain tab characters.
+* Due to a quirk in the XML processor, exercises must have a LABEL tag as the first child element in XML.
+
 # Yarn tools
 
 To get started, call ```yarn``` and then ```yarn install``` in the `sicp` folder.
