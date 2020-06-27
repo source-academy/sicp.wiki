@@ -11,4 +11,4 @@
 
    * Please use `<SPLITINLINE>` for `<FOOTNOTE>`!!
 
-* `<SPLIT>` and `<SPLITINLINE>` often contain `<SCHEME>` and `<JAVASCRIPT>` as child tags, which contain content from the two versions of the textbook respectively.
+* `<SPLIT>` and `<SPLITINLINE>` should contain `<SCHEME>` or `<JAVASCRIPT>` as child tags, which contain content from the two versions of the textbook respectively. Content other than `<SCHEME>` or `<JAVASCRIPT>` tags might get __ignored__.
