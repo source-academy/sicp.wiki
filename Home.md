@@ -18,6 +18,8 @@ A PDF edition developed in a `nodejs` system using `latex`:
 ## [[EPUB Edition|EPUB Edition]]
 An EPUB edition developed in a `nodejs` system using `latex` and `pandoc`.
 
+Exercise solutions are currently not included; add them by removing the comments at the end of `javascript/latexContent.js`.
+
 ```yarn epub```
 ## [[Web Edition|Web Edition]]
 A web edition developed in a `nodejs` system.
