@@ -1,3 +1,6 @@
+The Web edition contains a search button, programmed with an HTML form in:
+sicp/javascript/htmlContent.html
+
 This is done using Google Programmable Search, see https://cse.google.com/cse/all
 
 The configuration page is:
