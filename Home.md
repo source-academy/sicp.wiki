@@ -1,7 +1,7 @@
 # SICP JS on the Mac
 
 * Install [Homebrew](https://brew.sh/)
-* Install yarn: `brew install yarn`
+* Install yarn: `brew install yarn` (This will also install Node.js if it is not already installed.)
 * Install [LaTeX](http://www.tug.org/mactex/)
 
 # Adapter guidelines
