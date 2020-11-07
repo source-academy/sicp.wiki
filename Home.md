@@ -1,3 +1,9 @@
+# SICP JS on the Mac
+
+* Install [Homebrew](https://brew.sh/)
+* Install yarn: `brew install yarn`
+* Install [LaTeX](http://www.tug.org/mactex/)
+
 # Adapter guidelines
 
 * Never delete any parts from the original; use SPLIT and SPLITINLINE to mark sections where we deviate from the original. Use XML comments `<!--` and `-->` to comment out original LaTeX index commands, if you don't want to deal with `INDEX` tags for now.
