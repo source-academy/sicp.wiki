@@ -3,6 +3,11 @@
 * Install [Homebrew](https://brew.sh/)
 * Install yarn: `brew install yarn` (This will also install Node.js if it is not already installed.)
 * Install [LaTeX](http://www.tug.org/mactex/)
+* Make your own SICP JS as follows: ```yarn install
+yarn web
+yarn prepare
+yarn try
+``` and now point your browser to `http://localhost:8080/`
 
 # Adapter guidelines
 
