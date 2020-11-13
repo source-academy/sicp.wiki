@@ -81,6 +81,8 @@ The XML in SICP needs to be documented better. For now, the following serves as 
 * COMMENT: can be added anywhere in the text; will displayed only in the comparison edition, and are rendered there in grey. COMMENT makes a "span" element in HTML, meant for inline comments.
 * WEB_ONLY: can be added anywhere in the text; will only go in the web editions (JS and split). To get the right color-coding in the comparison edition, WEB_ONLY needs to be __inside of__ SPLIT tags. WEB_ONLY makes a "div" element in HTML, meant for paragraphs.
 * PDF_ONLY: can be added anywhere in the text; will only go in the PDF edition. Content shows up inline in the PDF. (currently rendered using a DIV paragraph in the comparison edition)
+* MITPRESS_ONLY: Like PDF_ONLY but only included in the MIT Press build of the PDF. Note that the MIT Press PDF build includes all PDF_ONLY tags. 
+* MITPRESS_INGORE: the contents of this form will be ignored in the MIT press build of the PDF. 
 * EXERCISE: mark a textbook exercise; must have a LABEL tag as their first element.
 * SOLUTION: add a solution to an EXERCISE; must be __inside of__ the EXERCISE tag that it refers to.
 * LABEL: have a NAME attribute so that other sections can refer with a REF tag to the element that has the LABEL.
