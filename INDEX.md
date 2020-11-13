@@ -8,3 +8,25 @@ Before the closing tag </INDEX>, we allow parentheses:
 Such elements need to appear in pairs to indicate page ranges. The opening element needs to appear in the source documents before the closing element.
 
 The PDF edition currently features an index. The ebook and web editions don't have an index at the moment; users need to rely on search for those editions.
+
+SICP coding standard mandates that index terms are on their own line. This may add trailing white space between the end of prose and an index, which in LaTeX may lead to lines overflowing with an entirely blank next line. This is extremely rare (<1 occurrence per mille!). If this happens, insert a comment between the prose and index terms to consume the space, like so: 
+```
+    <UL>
+      <LI>
+        <B>primitive expressions</B>, which represent the simplest
+        entities the language is concerned with,<!--
+        --><INDEX>primitive expression</INDEX>
+      </LI>
+      <LI>
+        <B>means of combination</B>, by which compound
+        elements are built from simpler ones, and<!--
+        --><INDEX>means of combination</INDEX><!--
+        --><INDEX>combination, means of</INDEX>
+      </LI>
+      <LI>
+        <B>means of abstraction</B>, by
+        which compound elements can be named and manipulated as units.<!--
+        --><INDEX>means of abstraction</INDEX>
+      </LI>
+    </UL>
+```
