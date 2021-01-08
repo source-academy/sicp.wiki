@@ -3,9 +3,18 @@ Here is how we indicate index entries in the XML:
 * `<INDEX>`: the usual rendering is applied to the content of the element
 * `<SUBINDEX>`: optional tag for subindex within index: the usual rendering is applied to the content of the element
 * `<ORDER>`: optional tag within `<INDEX>` and `<SUBINDEX>` to define the order in which the element appears in the (sub)index
+* `<DECLARATION>...</DECLARATION>: within <INDEX> or <SUBINDEX> creates JavaScript-formatted text (names) and a page number in italics
+* `<USE>...</USE>: within <INDEX> or <SUBINDEX> creates JavaScript-formatted text (names) and a page number in roman
 Before the closing tag </INDEX>, we allow parentheses: 
-* `<INDEX>... |(</INDEX>` ... `<INDEX>...|)</INDEX>`
+* `<INDEX>... <OPEN/></INDEX>` ... `<INDEX>...<CLOSE/></INDEX>`
 Such elements need to appear in pairs to indicate page ranges. The opening element needs to appear in the source documents before the closing element.
+* `<INDEX><PRIMITIVE/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "primitive functions"
+* `<INDEX><OPERATOR/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "operators"
+* `<INDEX>...<SEE>...</SEE></INDEX>: creates a "see" entry
+* `<INDEX>...<SEEALSO>...</SEEALSO></INDEX>: creates a "see also" entry
+
+Turn on margin annotations by setting indexAnnotations to true in javascript/parseXmlLatex.js
+* `<INDEX>...<FRAGILE/></INDEX>: avoids placing items into margin when indexAnnotations is turned on in parseXmlLatex.js
 
 The PDF edition currently features an index. The ebook and web editions don't have an index at the moment; users need to rely on search for those editions.
 
