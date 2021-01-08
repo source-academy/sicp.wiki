@@ -5,6 +5,7 @@ Here is how we indicate index entries in the XML:
 * `<ORDER>`: optional tag within `<INDEX>` and `<SUBINDEX>` to define the order in which the element appears in the (sub)index
 * `<DECLARATION>...</DECLARATION>`: within <INDEX> or <SUBINDEX> creates JavaScript-formatted text (names) and a page number in italics
 * `<USE>...</USE>`: within <INDEX> or <SUBINDEX> creates JavaScript-formatted text (names) and a page number in roman
+
 Before the closing tag </INDEX>, we allow parentheses: 
 * `<INDEX>... <OPEN/></INDEX>` ... `<INDEX>...<CLOSE/></INDEX>`
 Such elements need to appear in pairs to indicate page ranges. The opening element needs to appear in the source documents before the closing element.
