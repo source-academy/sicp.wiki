@@ -13,6 +13,8 @@ Such elements need to appear in pairs to indicate page ranges. The opening eleme
 * `<INDEX><OPERATOR/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "operators"
 * `<INDEX>...<SEE>...</SEE></INDEX>`: creates a "see" entry
 * `<INDEX>...<SEEALSO>...</SEEALSO></INDEX>`: creates a "see also" entry
+* index entries within figure captions create a (fig...) after the page number
+* index entries within exercises create a (ex...) after the page number
 
 Turn on margin annotations by setting indexAnnotations to true in javascript/parseXmlLatex.js
 * `<INDEX>...<FRAGILE/></INDEX>: avoids placing items into margin when indexAnnotations is turned on in parseXmlLatex.js
