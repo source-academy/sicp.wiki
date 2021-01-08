@@ -10,8 +10,8 @@ Before the closing tag </INDEX>, we allow parentheses:
 Such elements need to appear in pairs to indicate page ranges. The opening element needs to appear in the source documents before the closing element.
 * `<INDEX><PRIMITIVE/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "primitive functions"
 * `<INDEX><OPERATOR/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "operators"
-* `<INDEX>...<SEE>...</SEE></INDEX>: creates a "see" entry
-* `<INDEX>...<SEEALSO>...</SEEALSO></INDEX>: creates a "see also" entry
+* `<INDEX>...<SEE>...</SEE></INDEX>`: creates a "see" entry
+* `<INDEX>...<SEEALSO>...</SEEALSO></INDEX>`: creates a "see also" entry
 
 Turn on margin annotations by setting indexAnnotations to true in javascript/parseXmlLatex.js
 * `<INDEX>...<FRAGILE/></INDEX>: avoids placing items into margin when indexAnnotations is turned on in parseXmlLatex.js
