@@ -5,10 +5,7 @@ Here is how we indicate index entries in the XML:
 * `<ORDER>`: optional tag within `<INDEX>` and `<SUBINDEX>` to define the order in which the element appears in the (sub)index
 * `<DECLARATION>...</DECLARATION>`: within `<INDEX>` or `<SUBINDEX>` creates JavaScript-formatted text (names) and a page number in italics
 * `<USE>...</USE>`: within `<INDEX>` or `<SUBINDEX>` creates JavaScript-formatted text (names) and a page number in roman
-
-Before the closing tag </INDEX>, we allow parentheses: 
-* `<INDEX>... <OPEN/></INDEX>` ... `<INDEX>...<CLOSE/></INDEX>`
-Such elements need to appear in pairs to indicate page ranges. The opening element needs to appear in the source documents before the closing element.
+* `<INDEX>... <OPEN/></INDEX>` ... `<INDEX>...<CLOSE/></INDEX>`: indicating page ranges. Such elements need to appear in pairs, and the opening element needs to appear in the source documents before the closing element.
 * `<INDEX><PRIMITIVE/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "primitive functions"
 * `<INDEX><OPERATOR/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "operators"
 * `<INDEX>...<SEE>...</SEE></INDEX>`: creates a "see" entry
@@ -16,8 +13,8 @@ Such elements need to appear in pairs to indicate page ranges. The opening eleme
 * index entries within figure captions create a (fig...) after the page number
 * index entries within exercises create a (ex...) after the page number
 
-Turn on margin annotations by setting `indexAnnotations` to true in `javascript/parseXmlLatex.js`.
-* `<INDEX>...<FRAGILE/></INDEX>`: avoids placing items into margin when `indexAnnotations` is turned on in `parseXmlLatex.js`
+Turn on color-code margin annotations by setting `indexAnnotations` to true in `javascript/parseXmlLatex.js`.
+* `<INDEX>...<FRAGILE/></INDEX>`: avoids placing items into margin when `indexAnnotations` is turned on in `parseXmlLatex.js`. Instead, the items are placed inline in the text. Placement inside text is also used (even without explicit `<FRAGILE/>`) when the item appears in a footnote.
 
 The PDF edition currently features an index. The ebook and web editions don't have an index at the moment; users need to rely on search for those editions.
 
