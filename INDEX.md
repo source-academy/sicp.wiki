@@ -7,6 +7,7 @@ Here is how we indicate index entries in the XML:
 * `<USE>...</USE>`: within `<INDEX>` or `<SUBINDEX>` creates JavaScript-formatted text (names) and a page number in roman
 * `<INDEX>... <OPEN/></INDEX>` ... `<INDEX>...<CLOSE/></INDEX>`: indicating page ranges. Such elements need to appear in pairs, and the opening element needs to appear in the source documents before the closing element.
 * `<INDEX><PRIMITIVE/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "primitive functions"
+* `<INDEX><PARSING/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "parsing JavaScript"
 * `<INDEX><FUNCTION/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "function (JavaScript)"
 * `<INDEX><OPERATOR/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "operators"
 * `<INDEX>...<SEE>...</SEE></INDEX>`: creates a "see" entry
