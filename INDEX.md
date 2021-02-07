@@ -3,8 +3,8 @@ Here is how we indicate index entries in the XML:
 * `<INDEX>`: the usual rendering is applied to the content of the element
 * `<SUBINDEX>`: optional tag for subindex within index: the usual rendering is applied to the content of the element
 * `<ORDER>`: optional tag within `<INDEX>` and `<SUBINDEX>` to define the order in which the element appears in the (sub)index
-* `<DECLARATION>...</DECLARATION>`: within `<INDEX>` or `<SUBINDEX>` creates JavaScript-formatted text (names) and a page number in italics
-* `<USE>...</USE>`: within `<INDEX>` or `<SUBINDEX>` creates JavaScript-formatted text (names) and a page number in roman
+* `<DECLARATION>...</DECLARATION>`: within `<INDEX>` or `<SUBINDEX>` creates JavaScript-formatted text (names) and a page number in italics. The text is also used as order entry.
+* `<USE>...</USE>`: within `<INDEX>` or `<SUBINDEX>` creates JavaScript-formatted text (names) and a page number in roman. The text is also used as order entry.
 * `<INDEX>... <OPEN/></INDEX>` ... `<INDEX>...<CLOSE/></INDEX>`: indicating page ranges. Such elements need to appear in pairs, and the opening element needs to appear in the source documents before the closing element.
 * `<INDEX><PRIMITIVE/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "primitive functions"
 * `<INDEX><PARSING/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "parsing JavaScript"
