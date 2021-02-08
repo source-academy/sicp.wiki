@@ -14,9 +14,18 @@ Here is how we indicate index entries in the XML:
 * `<INDEX>...<SEEALSO>...</SEEALSO></INDEX>`: creates a "see also" entry
 * index entries within figure captions create a (fig...) after the page number
 * index entries within exercises create a (ex...) after the page number
+* `<INDEX>...<FRAGILE/></INDEX>`: avoids placing items into margin when `indexAnnotations` is turned on in `parseXmlLatex.js`. Instead, the items are placed inline in the text. Placement inside text is also used (even without explicit `<FRAGILE/>`) when the item appears in a footnote, figure, or chapter-opening quote.
 
-Turn on color-code margin annotations by setting `indexAnnotations` to true in `javascript/parseXmlLatex.js`.
-* `<INDEX>...<FRAGILE/></INDEX>`: avoids placing items into margin when `indexAnnotations` is turned on in `parseXmlLatex.js`. Instead, the items are placed inline in the text. Placement inside text is also used (even without explicit `<FRAGILE/>`) when the item appears in a footnote.
+Turn on color-code margin annotations by setting `indexAnnotations` to true in `javascript/parseXmlLatex.js`. The following colors are used:
+* blue: regular index entry
+* dark green: regular index subentry
+* brown: string for alphabetic ordering (not printed in index)
+* purple: JavaScript declaration as index entry (slanted line number)
+* green: JavaScript declaration as index subentry (slanted line number)
+* red: JavaScript name as index entry (normal line number)
+* turquoise: JavaScript name as index subentry (normal line number)
+* &lt;: used for an opening page range
+* &gt;: used for a closing page range
 
 The PDF edition currently features an index. The ebook and web editions don't have an index at the moment; users need to rely on search for those editions.
 
