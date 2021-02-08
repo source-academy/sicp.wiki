@@ -24,6 +24,8 @@ Turn on color-code margin annotations by setting `indexAnnotations` to true in `
 * green: JavaScript declaration as index subentry (slanted line number)
 * red: JavaScript name as index entry (normal line number)
 * turquoise: JavaScript name as index subentry (normal line number)
+* black: see
+* grey: see also
 * &lt;: used for an opening page range
 * &gt;: used for a closing page range
 
