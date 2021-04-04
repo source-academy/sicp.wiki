@@ -3,8 +3,8 @@ The PDF edition currently features an index. The ebook and web editions don't ha
 ## INDEX elements and subelements
 
 * `<INDEX>`: the usual rendering is applied to the content of the element
-* `<SUBINDEX>`: optional tag for subindex within index: the usual rendering is applied to the content of the element
-* `<ORDER>`: optional tag within `<INDEX>` and `<SUBINDEX>` to define the order in which the element appears in the (sub)index
+* `<SUBINDEX>`: optional element for subindex within index: the usual rendering is applied to the content of the element
+* `<ORDER>`: optional element within `<INDEX>` and `<SUBINDEX>` to define the order in which the element appears in the (sub)index
 * `<DECLARATION>...</DECLARATION>`: within `<INDEX>` or `<SUBINDEX>` creates JavaScript-formatted text (names) and a page number in italics. The text is also used as order entry.
 * `<USE>...</USE>`: within `<INDEX>` or `<SUBINDEX>` creates JavaScript-formatted text (names) and a page number in roman. The text is also used as order entry.
 * `<INDEX>... <OPEN/></INDEX>` ... `<INDEX>...<CLOSE/></INDEX>`: indicating page ranges. Such elements need to appear in pairs, and the opening element needs to appear in the source documents before the closing element.
@@ -33,7 +33,7 @@ Turn on color-code margin annotations by setting `indexAnnotations` to true in `
 * &lt;: used for an opening page range
 * &gt;: used for a closing page range
 
-## Placement of INDEX tags
+## Placement of INDEX elements
 
 * INDEX elements must be placed in separate lines.
 * INDEX elements must immediately precede the words or SNIPPET elements they are referring to.
