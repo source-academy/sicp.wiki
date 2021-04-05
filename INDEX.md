@@ -35,6 +35,7 @@ Turn on color-code margin annotations by setting `indexAnnotations` to true in `
 
 ## Placement of INDEX elements
 
-* INDEX elements must be placed in separate lines.
-* INDEX elements must immediately precede the words or SNIPPET elements they are referring to.
+* INDEX elements must be placed in separate lines, in ordinary text (TEXT, EXERCISE, FOOTNOTE etc), or in SNIPPET elements.
+* INDEX elements in ordinary text must be surrounded by text. They cannot occur at the beginning or at the end of a text element body.
+* INDEX elements can occur within SNIPPET tags. In that case the element is not producing any line in the output.
 * Multiple INDEX elements can occur in sequence, each in a separate line.
