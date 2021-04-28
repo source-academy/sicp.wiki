@@ -93,6 +93,7 @@ The XML in SICP needs to be documented better. For now, the following serves as 
 * META: within `<SNIPPET><JAVASCRIPT>...</JAVASCRIPT></SNIPPET>` and in normal text, this will produce an italics font intended for meta variables. `<META>` elements must not enclose any other elements.
 * METAPHRASE: within `<SNIPPET><JAVASCRIPT>...</JAVASCRIPT></SNIPPET>` and in normal text, this will produce an italics font within angle brackets, intended for meta-level phrases. `<METAPHRASE>` elements may include `<JAVASCRIPTINLINE>` elements, but no other elements.
 * JAVASCRIPTINLINE: will render the enclosed string as program syntax. `<JAVASCRIPTINLINE>` elements must not enclose any other elements. The `$` sign within `<JAVASCRIPTINLINE>` is rendered literally as a dollar sign.
+* SCHEMEINLINE: same as JAVASCRIPTINLINE
 
 # Policy on Issues and PRs
 
