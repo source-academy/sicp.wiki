@@ -92,6 +92,8 @@ The XML in SICP needs to be documented better. For now, the following serves as 
 * METAPHRASE: within `<SNIPPET><JAVASCRIPT>...</JAVASCRIPT></SNIPPET>` and in normal text, this will produce an italics font within angle brackets, intended for meta-level phrases. `<METAPHRASE>` elements may include `<JAVASCRIPTINLINE>` elements, but no other elements. No math allowed in `<METAPHRASE>`.
 * JAVASCRIPTINLINE: will render the enclosed string as program syntax. `<JAVASCRIPTINLINE>` elements must not enclose any other elements. The element may enclose the characters `{`, `}`, `%`, and `$`, all rendered literally. In addition, the content of `<JAVASCRIPTINLINE>` must not start with a blank character.
 * SCHEMEINLINE: same as JAVASCRIPTINLINE
+* SPACE adds a non-breaking space. 
+* FIXED_SPACE adds a non-breaking space in the same formatting as JAVASCRIPTINLINE. 
 
 # Policy on Issues and PRs
 
