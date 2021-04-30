@@ -2,6 +2,7 @@ Attributes of SNIPPET include:
 * EVAL: default: "yes", if "no": no link to a runnable program is generated.
 * LATEX: default: "no", if "yes": the body contains LaTeX formulas (enclosed in $)
 * HIDE: default: "no", if "yes": do not include this snippet in any output
+* POSTPADDING: default: "yes", if "no", don't output any whitespace for padding after this SNIPPET. This is used when a SNIPPET is directly before another element which has a padding of its own. 
 
 Tags within SNIPPET include:
 * NAME: string by which SNIPPETs can refer to each other, using REQUIRES and EXAMPLE
