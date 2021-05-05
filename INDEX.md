@@ -9,6 +9,7 @@ The PDF edition currently features an index. The ebook and web editions don't ha
 * `<USE>...</USE>`: within `<INDEX>` or `<SUBINDEX>` creates JavaScript-formatted text (names) and a page number in roman. The text is also used as order entry.
 * `<INDEX>... <OPEN/></INDEX>` ... `<INDEX>...<CLOSE/></INDEX>`: indicating page ranges. Such elements need to appear in pairs, and the opening element needs to appear in the source documents before the closing element.
 * `<INDEX><PRIMITIVE/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "primitive functions"
+* `<INDEX><PRIMITIVE/><SUBINDEX><DECLARATION>...</DECLARATION><ECMA>...</ECMA></SUBINDEX></INDEX>`: the `ECMA` element has the equivalent function in ECMAScript.
 * `<INDEX><PARSING/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "parsing JavaScript"
 * `<INDEX><FUNCTION/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "function (JavaScript)"
 * `<INDEX><OPERATOR/><SUBINDEX>...</SUBINDEX></INDEX>`: item is listed under "operators"
