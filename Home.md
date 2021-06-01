@@ -79,6 +79,7 @@ You can contribute to the exercise solutions through "Issues" or "Pull Request"
 The XML in SICP needs to be documented better. For now, the following serves as a quick reference.
 * [[INDEX|INDEX]]
 * [[SNIPPET|SNIPPET]]
+* [[FIGURE|FIGURE]]
 * [[SECTION|SECTION]] (similar: CHAPTER, SUBSECTION, SUBSUBSECTION)
 * [[SPLIT & SPLITINLINE|SPLIT]]
 * COMMENT: can be added anywhere in the text; will displayed only in the comparison edition, and are rendered there in grey. COMMENT makes a "span" element in HTML, meant for inline comments.
