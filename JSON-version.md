@@ -138,7 +138,7 @@ Footnote to display.
 A reference in the reference page.
 
 ### Attributes
-child: obj[]
+- child: obj[]
 
 ## BR, LaTeX, TeX
 These tags should be replaced with a line break, `LaTeX` and `TeX` accordingly.
@@ -152,31 +152,31 @@ These tags should apply styling to their child components.
 - TT - Generic Code
 
 ### Attributes
-child: obj[]
+- child: obj[]
 
 ## Figure
 A figure containing either image src, table or snippet. It may also have a caption.
 
 ### Attributes
-id: id, string
-scale?: scale of image, string (e.g. 50%)
-src?: src of image, string 
-snippet?: snippet, obj
-table?: table, obj
-captionName?: name of caption, string
-captionBody?: content of caption, obj[]
+- id: id, string
+- scale?: scale of image, string (e.g. 50%)
+- src?: src of image, string 
+- snippet?: snippet, obj
+- table?: table, obj
+- captionName?: name of caption, string
+- captionBody?: content of caption, obj[]
 
 ## Snippet
 A code snippet. If eval property is false, the code block should not be evaluated. if latex property is true, the code block should be parsed using latex. eval and latex cannot be both true at the same time.
 
 ### Attributes
-id: id, string
-body: code in plain text, string
-eval: eval flag, boolean
-latex: latex flag, boolean
-output?: output of program, string
-withoutPrepend?: compressed string of program without dependencies, string
-program?: compressed string of full program, string
-prepend?: compressed string of prepend, string
+- id: id, string
+- body: code in plain text, string
+- eval: eval flag, boolean
+- latex: latex flag, boolean
+- output?: output of program, string
+- withoutPrepend?: compressed string of program without dependencies, string
+- program?: compressed string of full program, string
+- prepend?: compressed string of prepend, string
 
 
