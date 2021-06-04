@@ -68,9 +68,9 @@ A section with a title and child objects.
 - child: obj[]
 
 ## OL, UL, LI
-OL: Ordered List
-UL: Unordered List
-LI: List Item
+- OL: Ordered List
+- UL: Unordered List
+- LI: List Item
 
 OL and UL objects contain an array of LI objects under the attribute `child`.
 
