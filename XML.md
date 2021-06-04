@@ -84,8 +84,8 @@ These tags are replaced by their corresponding symbols.
 
 Tags used to format text.
 
--`<WJ>` - Word Joiner, used to indicate that word separation should not occur at this position
--`<FIXED_SPACE>` - Non-breaking space
--`<ALLOW_BREAK>` - // TODO
--`<B>`- Bolded text
--`<EM>`- Emphasised text
+- `<WJ>` - Word Joiner, used to indicate that word separation should not occur at this position
+- `<FIXED_SPACE>` - Non-breaking space
+- `<ALLOW_BREAK>` - // TODO
+- `<B>`- Bolded text
+- `<EM>`- Emphasised text
