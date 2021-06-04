@@ -56,6 +56,11 @@ Generate all the `Source` code from the textbook, in a form suitable for running
 
 ```yarn js```
 
+## [[JSON]]
+Generate JSON files from the source XML files.
+
+```yarn json```
+
 ## [[Progressive Web App|Progressive Web App]]
 
 ## Other functions
