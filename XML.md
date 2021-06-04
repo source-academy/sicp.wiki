@@ -57,7 +57,6 @@ These tags are replaced by their corresponding symbols.
 |Tag|Symbol|
 |---|------|
 |`<APOS>`|'|
-|`<WJ>`|&#8288;|
 |`<AACUTE_LOWER>`|á|
 |`<AACUTE_UPPER>`|Á|
 |`<AGRAVE_LOWER>`|à|
@@ -79,3 +78,14 @@ These tags are replaced by their corresponding symbols.
 |`<SECT>`|§|
 |`<EMDASH>`|—|
 |`<ENDASH>`|–|
+|`<SPACE>`| |
+
+## Formatting tags
+
+Tags used to format text.
+
+-`<WJ>` - Word Joiner, used to indicate that word separation should not occur at this position
+-`<FIXED_SPACE>` - Non-breaking space
+-`<ALLOW_BREAK>` - // TODO
+-`<B>`- Bolded text
+-`<EM>`- Emphasised text
