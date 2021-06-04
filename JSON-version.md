@@ -175,8 +175,8 @@ body: code in plain text, string
 eval: eval flag, boolean
 latex: latex flag, boolean
 output?: output of program, string
-withoutPrepend: compressed string of program without dependencies, string
-program: compressed string of full program, string
-prepend: compressed string of prepend, string
+withoutPrepend?: compressed string of program without dependencies, string
+program?: compressed string of full program, string
+prepend?: compressed string of prepend, string
 
 
