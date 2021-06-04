@@ -52,7 +52,7 @@ See [[SPLIT]] for more information
 
 ## Symbols
 
-These tags are replaced by their corresponding symbols.
+The following tags are replaced by their corresponding symbols.
 
 |Tag|Symbol|
 |---|------|
