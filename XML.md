@@ -58,47 +58,24 @@ These tags are replaced by their corresponding symbols.
 |---|------|
 |`<APOS>`|'|
 |`<WJ>`|&#8288;|
-|`<>`||
-|`<>`||
-|`<>`||
-|`<>`||
-|`<>`||
-|`<>`||
-|`<>`||
-|`<>`||
-|`<>`||
-|`<>`||
-|`<>`||
-
-APOS: "'",
-  WJ: "",
-  AACUTE_LOWER: "á",
-  AACUTE_UPPER: "Á",
-  AGRAVE_LOWER: "à",
-  AGRAVE_UPPER: "À",
-  ACIRC_LOWER: "â",
-  EACUTE_LOWER: "é",
-  EACUTE_UPPER: "É",
-  EGRAVE_LOWER: "è",
-  EGRAVE_UPPER: "È",
-  ECIRC_LOWER: "ê",
-  OUML_LOWER: "ö",
-  OUML_UPPER: "Ö",
-  UUML_LOWER: "ü",
-  UUML_UPPER: "Ü",
-  CCEDIL_LOWER: "ç",
-  ELLIPSIS: "…",
-  AMP: "\\&",
-  DOLLAR: "\\$",
-  SECT: "§",
-
-  ALLOW_BREAK: "###", // will be replaced in processSnippet depending on rendering target (PDF, HTML, etc.)
-
-  EMDASH: "—",
-  ENDASH: "–",
-
-  BREAK: "\n",
-
-  SPACE: "~",
-  FIXED_SPACE: "{\\tt~}"
-
+|`<AACUTE_LOWER>`|á|
+|`<AACUTE_UPPER>`|Á|
+|`<AGRAVE_LOWER>`|à|
+|`<AGRAVE_UPPER>`|À|
+|`<ACIRC_LOWER>`|â|
+|`<EACUTE_LOWER>`|é|
+|`<EACUTE_UPPER>`|É|
+|`<EGRAVE_LOWER>`|è|
+|`<EGRAVE_UPPER>`|È|
+|`<ECIRC_LOWER>`|ê|
+|`<OUML_LOWER>`|ö|
+|`<OUML_UPPER>`|Ö|
+|`<UUML_LOWER>`|ü|
+|`<UUML_UPPER>`|Ü|
+|`<CCEDIL_LOWER>`|ç|
+|`<ELLIPSIS>`|…|
+|`<AMP>`|&|
+|`<DOLLAR>`|$|
+|`<SECT>`|§|
+|`<EMDASH>`|—|
+|`<ENDASH>`|–|
