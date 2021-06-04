@@ -82,7 +82,7 @@ The following tags are replaced by their corresponding symbols.
 
 ## Formatting tags
 
-Tags used to format text.
+These tags are used to format text.
 
 - `<WJ>` - Word Joiner, used to indicate that word separation should not occur at this position
 - `<FIXED_SPACE>` - Non-breaking space
