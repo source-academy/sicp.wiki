@@ -59,7 +59,7 @@ A paragraph of text.
 - id: id, string
 - child: obj[]
 
-## SECTION, SUBSECTION, SUBSUBSECTION, SUBHEADING, SUBSUBHEADING, MATTER, CHAPTER, REFERENCES
+## SECTION
 A section with a title and child objects.
 
 ### Attributes
