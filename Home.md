@@ -42,7 +42,7 @@ An EPUB edition developed in a `nodejs` system using `latex` and `pandoc`.
 ```yarn epub```
 
 ## [[Web Edition|Web Edition]]
-A web edition developed in a `nodejs` system.
+A web edition developed in a `nodejs` system. This edition is deprecated, replaced by [Interactive SICP](https://source-academy.github.io/interactive-sicp/).
 
 ```yarn web```
 
