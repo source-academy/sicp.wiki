@@ -6,10 +6,10 @@
   * Install [LaTeX](http://www.tug.org/mactex/)
   * yarn pdf
   * find the PDF in latex_pdf/sicpjs.pdf
-* Make your own SICP JS web edition as follows: 
+* Make your own SICP JS comparison edition as follows: 
 ```
 yarn install
-yarn web
+yarn split
 yarn prepare
 yarn try
 ``` 
