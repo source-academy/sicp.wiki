@@ -71,6 +71,7 @@ Generate JSON files from the source XML files.
 * `yarn prepare`: copies all generated files to `docs_out`
 * `yarn svgpdf`: converts all SVG files to PDF, for use by LaTeX
 * `yarn test`: runs all generated JavaScript files using [`js-slang`](https://github.com/source-academy/js-slang) and checks if the result matches the expected result; optional arguments: chapter section, for example `yarn test js_programs/chapter2/section3` only runs test cases of `chapter2` `section3`
+* `yarn nodetest`: runs all generated JavaScript files using `node` and checks if the result matches the expected result; optional arguments: chapter section, for example `yarn nodetest chapter2 section3` only runs test cases of `chapter2` `section3`
 * `yarn try`: start local webserver, with `docs_out` as root; visit `localhost:8080` with your browser to see if it all works (run `yarn all` and `yarn prepare` first)
 * `yarn checktags <argument>`: 0 or 1 arguments can be provided. If 0 arguments are provided, checks all XML files for tags which are not valid and print their locations to the console, where valid tags refer to those listed in the file: `./javascript/findBadTags.js`. If 1 argument is provided, looks for all instances of the provided argument as a tag name and print their locations to the console.
 
