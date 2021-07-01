@@ -93,7 +93,7 @@ Similar to tables in html, A table contains some TR (table row) and each TR cont
 ### TD Attributes
 - child: obj[]
 
-## LATEX, LATEXINLINE, META, METAPHRASE
+## LATEX, META, METAPHRASE
 Children to be formatted using LaTeX. For METAPHRASE tags, a `< >` is to be added surrounding the text. LATEX is displayed as a block while LATEXINLINE, META and METAPHRASE are displayed inline.
 
 ### Attributes
@@ -140,8 +140,8 @@ A reference in the reference page.
 ### Attributes
 - child: obj[]
 
-## BR, LaTeX, TeX
-These tags should be replaced with a line break, `LaTeX` and `TeX` accordingly.
+## BR
+This tags should be replaced with a line break.
 
 ## B, EM, JAVASCRIPTINLINE, TT
 These tags should apply styling to their child components.
