@@ -175,8 +175,7 @@ A code snippet. If eval property is false, the code block should not be evaluate
 - eval: eval flag, boolean
 - latex: latex flag, boolean
 - output?: output of program, string
-- withoutPrepend?: compressed string of program without dependencies, string
-- program?: compressed string of full program, string
-- prepend?: compressed string of prepend, string
+- program: compressed string of full program, string
+- prependLength: length of prepend (may be 0), number
 
 
