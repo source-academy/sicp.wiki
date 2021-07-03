@@ -59,13 +59,12 @@ A paragraph of text.
 - id: id, string
 - child: obj[]
 
-## SECTION
-A section with a title and child objects.
+## TITLE
+Title of a section.
 
 ### Attributes
-- id?: id, string
+- id: id, string
 - body: title, string
-- child: obj[]
 
 ## OL, UL, LI
 - OL: Ordered List
