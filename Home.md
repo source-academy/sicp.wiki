@@ -101,7 +101,7 @@ The XML in SICP needs to be documented better. For now, the following serves as 
 * FIXED_SPACE adds a non-breaking space in the same formatting as JAVASCRIPTINLINE. 
 * SHORT_SPACE adds a very small break inside JAVASCRIPT or SCHEME in a SNIPPET and allows, but tries not to have, a page break in that space.
 * SHORT_SPACE_AND_ALLOW_BREAK like SHORT_SPACE but suggests the break as a good place for a page break *if* one is needed close by. 
-
+* HYP inserts a \- in PDF and is ignored otherwise
 
 # Policy on Issues and PRs
 
