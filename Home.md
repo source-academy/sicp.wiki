@@ -90,6 +90,8 @@ The XML in SICP needs to be documented better. For now, the following serves as 
 * WEB_ONLY: can be added anywhere in the text; will only go in the web editions (JS and split). To get the right color-coding in the comparison edition, WEB_ONLY needs to be __inside of__ SPLIT tags. WEB_ONLY makes a "div" element in HTML, meant for paragraphs.
 * PDF_ONLY: can be added anywhere in the text; will only go in the PDF edition. Content shows up inline in the PDF. (currently rendered using a DIV paragraph in the comparison edition)
 * EXERCISE: mark a textbook exercise; must have a LABEL tag as their first element.
+* QUOTE: put the content inside of a pair of double quotation marks.
+* BLOCKQUOTE: set the content apart from the rest to be identifiable as a quotation.
 * SOLUTION: add a solution to an EXERCISE; must be __inside of__ the EXERCISE tag that it refers to.
 * LABEL: have a NAME attribute so that other sections can refer with a REF tag to the element that has the LABEL.
 * REF: have a NAME attribute to refer to elements that are tagged with LABEL. 
