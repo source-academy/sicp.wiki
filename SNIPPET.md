@@ -14,8 +14,8 @@ Tags within SNIPPET include:
 * JAVASCRIPT_TEST: the JavaSCript source for testing programs with `yarn test`. Overrides JAVASCRIPT and JAVASCRIPT_RUN if present. In the runnable program, REQUIRES snippets are recursively added, see REQUIRES above.
 * JAVASCRIPT_OUTPUT: the content is added to the PDF version in italics after the program, similar to the original SICP; also shows in comparison edition
 * JAVASCRIPT_PROMPT: the content is added to the PDF version in italics before the program, similar to the original SICP; also shows in comparison edition
-* JAVASCRIPT_LONELY: the content is added to the PDF version in italics, similar to the original SICP; also shows in comparison edition; spacing such that there is no JAVASCRIPT tag
+* SCHEMEPROMPT: the content is added to the comparison edition before the SCHEME program.
 * SCHEME: the Scheme source for display in the comparison edition
 * SCHEMEOUTPUT: the content is added to the comparison edition after the SCHEME program.
 
-If (JAVASCRIPT or JAVASCRIPT_OUTPUT) and (SCHEME or SCHEMEOUTPUT) are present, the online comparison edition shows a side-by-side view.
+If (JAVASCRIPT or JAVASCRIPT_PROMPT or JAVASCRIPT_OUTPUT) and (SCHEME or SCHEMEPROMPT or SCHEMEOUTPUT) are present, the online comparison edition shows a side-by-side view.
