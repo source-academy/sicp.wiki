@@ -105,6 +105,9 @@ The XML in SICP needs to be documented better. For now, the following serves as 
 * SHORT_SPACE_AND_ALLOW_BREAK like SHORT_SPACE but suggests the break as a good place for a page break *if* one is needed close by. 
 * HYP inserts a \- in PDF and is ignored otherwise
 
+## Page breaking 
+* In <PDF_ONLY>, we can use `\begin{ABSOLUTELYNOPAGEBREAK} ... \end{ABSOLUTELYNOPAGEBREAK}` to prevent a page break. This is not a great way, but serves as documentation for now. When this command introduces white space or break things, better document unwanted page breaks with a FIXME. 
+
 # Policy on Issues and PRs
 
 Open Issues and PRs should be actionable. When we decide to postpone an Issue or PR, it *can* be closed but should remain marked with the label `_postponed`. After a major milestone (a semester) we will re-visit postponed Issues and PRs and re-open them.
