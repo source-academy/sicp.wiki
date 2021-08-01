@@ -1,3 +1,5 @@
+This section is a work in progress.
+
 # XML Tags
 
 This section serves to document the different XML tags used.
