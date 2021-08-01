@@ -19,3 +19,8 @@ Tags within SNIPPET include:
 * SCHEMEOUTPUT: the content is added to the comparison edition after the SCHEME program.
 
 If (JAVASCRIPT or JAVASCRIPT_PROMPT or JAVASCRIPT_OUTPUT) and (SCHEME or SCHEMEPROMPT or SCHEMEOUTPUT) are present, the online comparison edition shows a side-by-side view.
+
+Tags within JAVASCRIPT include:
+* META: to print names in italics
+* METAPHRASE: to print phrases in italics and enclose them in angle brackets
+* SHORT_SPACE: to create some space between two lines, but less than a full empty line
