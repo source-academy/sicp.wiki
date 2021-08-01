@@ -23,4 +23,4 @@ If (JAVASCRIPT or JAVASCRIPT_PROMPT or JAVASCRIPT_OUTPUT) and (SCHEME or SCHEMEP
 Tags within JAVASCRIPT include:
 * META: to print names in italics
 * METAPHRASE: to print phrases in italics and enclose them in angle brackets
-* SHORT_SPACE: to create some space between two lines, but less than a full empty line
+* SHORT_SPACE: to create some space between two lines, but less than a regular empty line
