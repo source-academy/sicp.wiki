@@ -103,13 +103,25 @@ The XML in SICP needs to be documented better. For now, the following serves as 
 * FIXED_SPACE adds a non-breaking space in the same formatting as JAVASCRIPTINLINE. 
 * SHORT_SPACE adds a very small break inside JAVASCRIPT or SCHEME in a SNIPPET and allows, but tries not to have, a page break in that space.
 * SHORT_SPACE_AND_ALLOW_BREAK like SHORT_SPACE but suggests the break as a good place for a page break *if* one is needed close by. 
-* HYP inserts a \- in PDF and is ignored otherwise
+* HYP inserts a - in PDF and is ignored otherwise
+* SOFT_HYP inserts a soft hyphenation in PDF and is ignored otherwise
 * TABLE, TR, TD: as usual in HTML; spacing: 1.5 lines; in addition:
  * TR DOUBLESPACE="yes": use double spacing before this row
  * TR SINGLESPACE="yes": use single spacing before this row
 
-## Page breaking 
-* In <PDF_ONLY>, we can use `\begin{ABSOLUTELYNOPAGEBREAK} ... \end{ABSOLUTELYNOPAGEBREAK}` to prevent a page break. This is not a great way, but serves as documentation for now. When this command introduces white space or break things, better document unwanted page breaks with a FIXME. 
+## Pagination 
+The following commands are available when building a PDF and ignored otherwise: 
+* KEEP_TOGETHER tries to keep the paragraph in which the tag appears on a single page by adding penalties for breaking
+* START_KEEP_TOGETHER keeps everything up to the matching STOP_KEEP_TOGETHER in a single unbreakable box. Inside such a box you might have to add a NOINDENT if that is the desired behaviour. Beware: since these commands translate to a box, they must properly nest their LaTeX contennt.
+* SHRINK_PARAGRAPH tries to fit the paragraph in which the tag appears on fewer lines. It takes an optional argument `lines="X"` whose default value is 1.
+* STRETCH_PARAGRAPH tries to stretch the paragraph in which the tag appears to span more lines. It takes an optional argument `lines="X"` whose default value is 1.
+* DONT_BREAK_PAGE suggests that this is a bad place for a page break. It takes an optional argument `strength="X"` whose default value is 4. Legal values are 0-4.
+* DO_BREAK_PAGE suggests that this is a good place for a page break. It takes an optional argument `strength="X"` whose default value is 4. Legal values are 0-4.
+* FORCE_PAGE_BREAK_AND_FILL clears the page and starts a new page.
+* FILBREAK is a WIP -- if inserted around content to keep together, then breaks will only happen at a place of one of those FILBREAKs if at all.
+* LONG_PAGE -- allows the page to grow by 1 or more lines. It takes an optional argument `lines="X"` whose default value is 1. 
+* SHORT_PAGE -- allows the page to shrink by 1 or more lines. It takes an optional argument `lines="X"` whose default value is 1. 
+
 
 # Policy on Issues and PRs
 
