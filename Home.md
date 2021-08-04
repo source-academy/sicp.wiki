@@ -108,6 +108,7 @@ The XML in SICP needs to be documented better. For now, the following serves as 
 * TABLE, TR, TD: as usual in HTML; spacing: 1.5 lines; in addition:
  * TR DOUBLESPACE="yes": use double spacing before this row
  * TR SINGLESPACE="yes": use single spacing before this row
+* EXERCISE_FOLLOWED_BY_TEXT: for adding the right amount of space in this situation.
 
 ## Pagination 
 The following commands are available when building a PDF and ignored otherwise: 
