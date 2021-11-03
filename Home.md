@@ -35,17 +35,6 @@ A PDF edition developed in a `nodejs` system using `latex`:
 
 Exercise solutions are currently not included; add them by removing the comments at the end of `javascript/latexContent.js`.
 
-## [[EPUB Edition|EPUB Edition]]
-
-An EPUB edition developed in a `nodejs` system using `latex` and `pandoc`.
-
-```yarn epub```
-
-## [[Web Edition|Web Edition]]
-A web edition developed in a `nodejs` system. This edition is deprecated, replaced by [Interactive SICP](https://source-academy.github.io/interactive-sicp/).
-
-```yarn web```
-
 ## [[Comparison Edition|Split Edition]]
 A split web edition that displays the original and Javascript adaption of the SICP textbook side-by-side.
 
@@ -57,7 +46,7 @@ Generate all the `Source` code from the textbook, in a form suitable for running
 ```yarn js```
 
 ## [[JSON]]
-Generate JSON files from the source XML files.
+Generate JSON files from the source XML files. Used by [Interactive SICP JS](https://sourceacademy.org/sicpjs).
 
 ```yarn json```
 
