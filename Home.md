@@ -1,3 +1,7 @@
+# Requirements
+
+* node: known working version: v14.17.2
+
 # SICP JS on the Mac
 
 * Install [Homebrew](https://brew.sh/)
