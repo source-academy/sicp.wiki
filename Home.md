@@ -40,8 +40,6 @@ A PDF edition developed in a `nodejs` system using `latex`:
 
 ```yarn pdf```
 
-Exercise solutions are currently not included; add them by removing the comments at the end of `javascript/latexContent.js`.
-
 ## [[Comparison Edition|Split Edition]]
 A split web edition that displays the original and Javascript adaption of the SICP textbook side-by-side.
 
