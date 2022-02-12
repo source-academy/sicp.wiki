@@ -55,7 +55,7 @@ Generate JSON files from the source XML files. Used by [Interactive SICP JS](htt
 
 ```yarn json```
 
-The JSON files are deployed to `https://source-academy.github.io/sicp/json/...` and read by the frontend. Example: [https://source-academy.github.io/sicp/json/2.2.4.json](https://source-academy.github.io/sicp/json/2.2.4.json).
+The JSON files are deployed to `https://source-academy.github.io/sicp/json/...` and read by the frontend. Example: [https://source-academy.github.io/sicp/json/2.2.4.json](https://source-academy.github.io/sicp/json/2.2.4.json) is loaded by page [https://sourceacademy.org/sicpjs/2.2.4](https://sourceacademy.org/sicpjs/2.2.4).
 
 ## [[Progressive Web App|Progressive Web App]]
 
