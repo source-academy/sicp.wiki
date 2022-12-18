@@ -58,11 +58,17 @@ Generate JSON files from the source XML files. Used by [Interactive SICP JS](htt
 The JSON files are deployed to `https://source-academy.github.io/sicp/json/...` and read by the frontend. Example: [https://source-academy.github.io/sicp/json/2.2.4.json](https://source-academy.github.io/sicp/json/2.2.4.json) is loaded by page [https://sourceacademy.org/sicpjs/2.2.4](https://sourceacademy.org/sicpjs/2.2.4).
 
 Test the JSON version by starting a local web server with
+
 ```yarn tryjson```
+
 Then, set the `frontend` environment `.env` as follows:
+
 ```REACT_APP_SICPJS_BACKEND_URL="http://127.0.0.1:8080/"```
+
 Now start the `frontend` by running 
+
 ```yarn start```
+
 Go to "SICP JS" in the frontend to see the JSON version of the textbook.
 
 ## [[Progressive Web App|Progressive Web App]]
