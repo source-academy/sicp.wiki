@@ -69,7 +69,11 @@ Now start the `frontend` by running
 
 ```yarn start```
 
-Go to "SICP JS" in the frontend to see the JSON version of the textbook.
+Point your browser to
+
+```http://localhost:8000/sicpjs```
+
+ to see the JSON version of the textbook.
 
 ## [[Progressive Web App|Progressive Web App]]
 
