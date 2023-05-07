@@ -37,7 +37,8 @@ sudo apt install python-is-python3
 # Everything we need to build gl and gl-headless
 sudo apt install -y build-essential g++-10 libxi-dev libxext-dev libpixman-1-dev libcairo2-dev libpango1.0-dev libjpeg8-dev libgif-dev libjpeg-dev librsvg2-dev mesa-common-dev
 
-yarn install
+# Yarn install with G++10.
+CXX=g++-10 yarn install
 ```
 
 # Adapter guidelines
