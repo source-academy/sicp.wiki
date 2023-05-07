@@ -22,6 +22,24 @@ yarn try
 ``` 
 and now point your browser to `http://localhost:8080/`
 
+# SICP JS on Ubuntu
+
+The following instructions are tested on Ubuntu 22.04.
+
+* Install npm and node
+* Install yarn
+* Run the following:
+```sh
+sudo apt install latexmk
+# aliases python to python3 for gyp
+sudo apt install python-is-python3
+
+# Everything we need to build gl and gl-headless
+sudo apt install -y build-essential g++-10 libxi-dev libxext-dev libpixman-1-dev libcairo2-dev libpango1.0-dev libjpeg8-dev libgif-dev libjpeg-dev librsvg2-dev mesa-common-dev
+
+yarn install
+```
+
 # Adapter guidelines
 
 * Never delete any parts from the original; use SPLIT and SPLITINLINE to mark sections where we deviate from the original. Use XML comments `<!--` and `-->` to comment out original LaTeX index commands, if you don't want to deal with `INDEX` tags for now.
