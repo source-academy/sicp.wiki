@@ -1,9 +1,9 @@
 # Requirements
 
-* node (for everything): known working version: v14.17.2
+* node (for everything): known working version: v18.17.1
 * latex (for generating the PDF)
-  * latexmk: known working version: 4.67
-  * pdflatex: known working version: pdfTeX 3.14159265-2.6-1.40.21 (TeX Live 2020), kpathsea version 6.3.2
+  * latexmk: known working version: 4.79
+  * pdflatex: known working version: pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023), kpathsea version 6.3.5
 
 # SICP JS on the Mac
 
