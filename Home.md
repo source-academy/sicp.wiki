@@ -40,6 +40,18 @@ sudo apt install -y build-essential g++-10 libxi-dev libxext-dev libpixman-1-dev
 # Yarn install with G++10.
 CXX=g++-10 yarn install
 ```
+* Make your own PDF as follows:
+  * Install [LaTeX](http://www.tug.org/mactex/)
+  * yarn pdf
+  * find the PDF in latex_pdf/sicpjs.pdf
+* Make your own SICP JS comparison edition as follows: 
+```
+yarn install
+yarn split
+yarn prepare
+yarn try
+``` 
+and now point your browser to `http://localhost:8080/`
 
 # Adapter guidelines
 
