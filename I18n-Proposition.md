@@ -7,7 +7,7 @@ For each language, there will be a prompt and a dictionary file. These files tog
 When the repo is deployed, besides generating ```docs_out``` for the original XMLs, the translated XMLs will be pulled from ```translated_xmls``` and will run through the scripts for generating ```docs_out```.
 
 The whole process of the proposed github action:
-1. Check whether there are changes of the prompts, the dictionaries or the English XMLs. (using ```dorny/path-filters@v3```)
+1. Check whether there are changes of the prompts, the dictionaries or the English XMLs. (using ```tj-actions/changed-files```)
 2. When changes exist, the translator will be triggered to translate the English XMLs into other languages and store the output in ```translated_xmls```.
 3. Run the generating scripts on the English XMLs.
 4. Pull ```translated_xmls```, and run the generating scripts for each language.
