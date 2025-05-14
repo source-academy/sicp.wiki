@@ -28,3 +28,13 @@ Use ```npx tsx index.ts``` or ```yarn trans``` to invoke the translator. In the 
 1. ```<trans> <path1> <path2> ...```: translate the English XMLs at the paths ```<path1>,<path2>,...``` to every language.
 
 # Future Directions
+1. Abstract all translation instructions, system prompts and dictionaries to individual files for greater customisability and easy updating. This could allow end users to create pull requests to edit system prompts and enhance the resulted translations. These files will likely live in a folder, within which the folder structures and file names are identical to the xml/en folder.
+1. Modify and improve javascript/index.js parsing logics:
+    - properly handle the search index generation. Currently, one single search index is generated for all languages.
+    - implement parsing for other file types aside from json. Only json parsing is implemented for i18n for now.
+    - check extensively unintended consequences of changes made to index.js that allows parsing of different languages.
+1. Modify the parsing logic from xml to json to allow for partial translations (i.e. only selected files for a single language has to be present. Currently, the parsing logic requires all files to be present)
+1. Create an API for frontend to read available languages for each section. Update frontend to handle gracefully when a language option does not exist when selecting next/previous section.
+1. Add ability in frontend to request for specific languages
+1. Improve Terminal UI to track translation progress of individual files.
+1. In production, XML parsers are created in non-strict mode (strict: false). Consider doing development in strict mode to better spot possible issues in chunking logic and AI responses.
