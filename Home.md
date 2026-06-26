@@ -69,6 +69,8 @@ Extract the textbook programs using
 ```
 SICP_EDITION=py yarn programs
 ```
+into a folder `programs_py`.
+
 Run the programs using
 ```
 SICP_EDITION=py yarn test
