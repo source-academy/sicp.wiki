@@ -63,6 +63,22 @@ yarn try
 ``` 
 and now point your browser to `http://localhost:8080/`
 
+# Testing of texbook programs
+
+Extract the textbook programs using
+```
+SICP_EDITION=py yarn programs
+```
+Run the programs using
+```
+SICP_EDITION=py yarn test
+```
+or for specific chapters or sections
+```
+SICP_EDITION=py yarn test -- programs_py/chapter1
+SICP_EDITION=py yarn test -- programs_py/chapter1/section3
+```
+
 # Adapter guidelines
 
 * Never delete any parts from the original; use SPLIT and SPLITINLINE to mark sections where we deviate from the original. Use XML comments `<!--` and `-->` to comment out original LaTeX index commands, if you don't want to deal with `INDEX` tags for now.
