@@ -1,3 +1,14 @@
+# Versions
+
+This repo supports SICP in JavaScript, called SICP JS, and in Python, called SICPy. To get the Python version, set the environment variable
+```
+SICP_EDITION=py
+```
+For example, to get SICPy in PDF, call
+```
+SICP_EDITION=py yarn pdf
+```
+
 # Requirements
 
 * node (for everything): known working version: v18.17.1
